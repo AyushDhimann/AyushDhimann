@@ -1,15 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-11-30T05:14:02.839144+05:30",
-    "viewer_count": 11160,
-    "views_in_last_6h": 0
-  },
-  {
-    "timestamp_ist": "2026-11-30T12:00:49.447576+05:30",
-    "viewer_count": 11160,
-    "views_in_last_6h": 0
-  },
-  {
     "timestamp_ist": "2026-12-01T06:42:21.849751+05:30",
     "viewer_count": 11160,
     "views_in_last_6h": 0
@@ -51,6 +41,11 @@
   },
   {
     "timestamp_ist": "2026-12-07T01:25:02.269954+05:30",
+    "viewer_count": 11163,
+    "views_in_last_6h": 0
+  },
+  {
+    "timestamp_ist": "2026-12-07T12:01:53.168043+05:30",
     "viewer_count": 11163,
     "views_in_last_6h": 0
   }
