@@ -1,10 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-26T18:01:05.568563+05:30",
-    "viewer_count": 11189,
-    "views_in_last_6h": 0
-  },
-  {
     "timestamp_ist": "2026-12-27T02:56:31.221685+05:30",
     "viewer_count": 11189,
     "views_in_last_6h": 0
@@ -98,5 +93,10 @@
     "timestamp_ist": "2027-01-02T10:30:06.086965+05:30",
     "viewer_count": 11198,
     "views_in_last_6h": 0
+  },
+  {
+    "timestamp_ist": "2027-01-02T18:36:34.058037+05:30",
+    "viewer_count": 11199,
+    "views_in_last_6h": 1
   }
 ]
